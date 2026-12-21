@@ -1,0 +1,25 @@
+
+body {
+  background: linear-gradient(45deg
+,#4ade80, #0c4a6e); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+div.card {
+    background-color: #ffffff;
+    padding: 60px;
+    border-radius: 30px;
+}
+
+button {
+    background-color: yellow;
+    border: 1px solid #ccc;
+     cursor: pointer;
+}
+
+#message {
+    text-align: center;
+}
